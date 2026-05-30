@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+opencv-python-headless
+numpy
+mediapipe
+fal-client
+python-dotenv
+pydantic

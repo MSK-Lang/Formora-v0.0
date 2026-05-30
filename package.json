@@ -1,0 +1,17 @@
+{
+  "name": "formora",
+  "version": "1.0.0",
+  "description": "Visual Revenue Architecture for elite aesthetic clinics",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w apps/web & npm run dev -w apps/api",
+    "init-db": "npm run init-db -w apps/api",
+    "seed": "npm run seed -w apps/api",
+    "build": "npm run build -w apps/web -w apps/api",
+    "start": "npm run start -w apps/api"
+  }
+}
